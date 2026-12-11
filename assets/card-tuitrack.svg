@@ -12,33 +12,19 @@
   <rect x="1.5" y="1.5" width="487" height="167" rx="14" fill="url(#cBg)" stroke="#24344D" stroke-width="1.2"/>
   <rect x="24" y="1.5" width="130" height="3" rx="1.5" fill="#A78BFA"/>
   <circle cx="460" cy="24" r="78" fill="#A78BFA" opacity="0.06"/>
-
-  <!-- Status Pill -->
   <circle cx="30" cy="30" r="3.5" fill="#A78BFA">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <text x="41" y="34" class="mono" font-size="10" font-weight="700" fill="#A78BFA" letter-spacing="1">SYSTEMS // RUST TUI</text>
-
-  <!-- Title & Desc -->
   <text x="24" y="68" class="sans" font-size="18.5" font-weight="800" fill="#F8FAFC" letter-spacing="-0.3">TuiTrack</text>
   <text x="24" y="92" class="sans" font-size="12.2" fill="#94A3B8">Terminal-first personal dashboard for finance, work</text>
-  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">logs, secret notes & live Binance market tracking.</text>
-
-  <!-- Animated Micro-Motif -->
-  
-          <g transform="translate(408, 24)">
+  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">logs, secret notes &amp; live Binance market tracking.</text>
+  <g transform="translate(408, 24)">
             <rect x="0" y="0" width="56" height="38" rx="6" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1"/>
             <text x="8" y="16" font-family="monospace" font-size="10" fill="#A78BFA">&gt;_</text>
             <rect x="24" y="8" width="6" height="10" fill="#F59E0B"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
             <line x1="8" y1="27" x2="44" y2="27" stroke="#38BDAE" stroke-width="2" stroke-linecap="round" stroke-dasharray="18 20"><animate attributeName="stroke-dashoffset" values="38;0" dur="2s" repeatCount="indefinite"/></line>
           </g>
-        
-
-  <!-- Tech Pills -->
-  <rect x="24" y="126" width="83" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="65.4" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Rust 2024</text>
-  <rect x="114.8" y="126" width="68" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="149.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Ratatui</text>
-  <rect x="191.2" y="126" width="83" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="232.6" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Crossterm</text>
-
-  <!-- Action Hint -->
+  <rect x="24" y="126" width="83" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="65.4" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Rust 2024</text><rect x="114.8" y="126" width="68" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="149.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Ratatui</text><rect x="191.2" y="126" width="83" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="232.6" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Crossterm</text>
   <text x="466" y="142" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#A78BFA">OPEN ↗</text>
 </svg>
