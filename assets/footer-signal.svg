@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" width="1000" height="124" role="img" aria-label="Footer Signal Wave">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0E17"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0A0E17"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDAE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="2" y="2" width="996" height="120" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @keyframes driftA { 0% { transform: translateX(0px); } 100% { transform: translateX(-250px); } }
+      @keyframes driftB { 0% { transform: translateX(-250px); } 100% { transform: translateX(0px); } }
+      .wA { animation: driftA 7s linear infinite; }
+      .wB { animation: driftB 10s linear infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect x="2" y="2" width="996" height="120" rx="16" fill="url(#fBg)"/>
+    <path class="wA" fill="url(#waveA)" d="M0 78 Q62.5 52 125 78 T250 78 T375 78 T500 78 T625 78 T750 78 T875 78 T1000 78 T1125 78 T1250 78 V124 H0 Z"/>
+    <path class="wB" fill="url(#waveB)" d="M0 88 Q62.5 66 125 88 T250 88 T375 88 T500 88 T625 88 T750 88 T875 88 T1000 88 T1125 88 T1250 88 V124 H0 Z"/>
+    <text x="500" y="44" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#F8FAFC" letter-spacing="2">CODE × HARDWARE × APPLIED AI</text>
+    <text x="500" y="68" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8" letter-spacing="0.8">Muhammad Alif Ferdyansyah · github.com/Alifferdiansyah334</text>
+  </g>
+  <rect x="2" y="2" width="996" height="120" rx="16" fill="none" stroke="#24344D" stroke-width="1.2"/>
+</svg>
