@@ -12,33 +12,19 @@
   <rect x="1.5" y="1.5" width="487" height="167" rx="14" fill="url(#cBg)" stroke="#24344D" stroke-width="1.2"/>
   <rect x="24" y="1.5" width="130" height="3" rx="1.5" fill="#F59E0B"/>
   <circle cx="460" cy="24" r="78" fill="#F59E0B" opacity="0.06"/>
-
-  <!-- Status Pill -->
   <circle cx="30" cy="30" r="3.5" fill="#F59E0B">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <text x="41" y="34" class="mono" font-size="10" font-weight="700" fill="#F59E0B" letter-spacing="1">WEB PLATFORM // SIMS</text>
-
-  <!-- Title & Desc -->
   <text x="24" y="68" class="sans" font-size="18.5" font-weight="800" fill="#F8FAFC" letter-spacing="-0.3">Scitech-Inventory-Management</text>
-  <text x="24" y="92" class="sans" font-size="12.2" fill="#94A3B8">Internal inventory & equipment loan platform with</text>
-  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">real-time tracking, role access & audit workflows.</text>
-
-  <!-- Animated Micro-Motif -->
-  
-          <g transform="translate(412, 26)">
+  <text x="24" y="92" class="sans" font-size="12.2" fill="#94A3B8">Internal inventory &amp; equipment loan platform with</text>
+  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">real-time tracking, role access &amp; audit workflows.</text>
+  <g transform="translate(412, 26)">
             <rect x="0" y="16" width="8" height="22" rx="2" fill="#F59E0B" opacity="0.45"><animate attributeName="height" values="14;26;14" dur="2.1s" repeatCount="indefinite"/><animate attributeName="y" values="24;12;24" dur="2.1s" repeatCount="indefinite"/></rect>
             <rect x="13" y="8" width="8" height="30" rx="2" fill="#F59E0B" opacity="0.75"><animate attributeName="height" values="30;16;30" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="8;22;8" dur="1.8s" repeatCount="indefinite"/></rect>
             <rect x="26" y="12" width="8" height="26" rx="2" fill="#38BDAE"><animate attributeName="height" values="20;34;20" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="18;4;18" dur="2.4s" repeatCount="indefinite"/></rect>
             <rect x="39" y="20" width="8" height="18" rx="2" fill="#F59E0B" opacity="0.6"><animate attributeName="height" values="12;24;12" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="26;14;26" dur="1.9s" repeatCount="indefinite"/></rect>
           </g>
-        
-
-  <!-- Tech Pills -->
-  <rect x="24" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="69.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Next.js 15</text>
-  <rect x="122.0" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="167.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">TypeScript</text>
-  <rect x="220.0" y="126" width="76" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="257.8" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Appwrite</text>
-
-  <!-- Action Hint -->
+  <rect x="24" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="69.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Next.js 15</text><rect x="122.0" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="167.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">TypeScript</text><rect x="220.0" y="126" width="76" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="257.8" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Appwrite</text>
   <text x="466" y="142" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#F59E0B">OPEN ↗</text>
 </svg>
