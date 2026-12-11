@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 170" width="490" height="170" role="img" aria-label="Quizify (quiz-app)">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="487" height="167" rx="14" fill="url(#cBg)" stroke="#24344D" stroke-width="1.2"/>
+  <rect x="24" y="1.5" width="130" height="3" rx="1.5" fill="#FB7185"/>
+  <circle cx="460" cy="24" r="78" fill="#FB7185" opacity="0.06"/>
+
+  <!-- Status Pill -->
+  <circle cx="30" cy="30" r="3.5" fill="#FB7185">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="41" y="34" class="mono" font-size="10" font-weight="700" fill="#FB7185" letter-spacing="1">INTERACTIVE // GAMIFIED</text>
+
+  <!-- Title & Desc -->
+  <text x="24" y="68" class="sans" font-size="18.5" font-weight="800" fill="#F8FAFC" letter-spacing="-0.3">Quizify (quiz-app)</text>
+  <text x="24" y="92" class="sans" font-size="12.2" fill="#94A3B8">Turn any CSV dataset into a fast, animated,</text>
+  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">game-like interactive quiz with Framer Motion.</text>
+
+  <!-- Animated Micro-Motif -->
+  
+          <g transform="translate(412, 26)">
+            <circle cx="10" cy="18" r="7" fill="none" stroke="#FB7185" stroke-width="2" stroke-dasharray="32 12"><animateTransform attributeName="transform" type="rotate" from="0 10 18" to="360 10 18" dur="3.5s" repeatCount="indefinite"/></circle>
+            <circle cx="36" cy="18" r="11" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="48 18"><animateTransform attributeName="transform" type="rotate" from="360 36 18" to="0 36 18" dur="4.5s" repeatCount="indefinite"/></circle>
+            <circle cx="36" cy="18" r="3" fill="#FB7185"/>
+          </g>
+        
+
+  <!-- Tech Pills -->
+  <rect x="24" y="126" width="68" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="58.2" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Next.js</text>
+  <rect x="100.4" y="126" width="112" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="156.2" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Framer Motion</text>
+  <rect x="220.0" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="265.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Papa Parse</text>
+
+  <!-- Action Hint -->
+  <text x="466" y="142" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#FB7185">OPEN ↗</text>
+</svg>
