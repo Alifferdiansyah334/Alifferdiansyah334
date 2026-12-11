@@ -1,167 +1,187 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Muhammad Alif Ferdyansyah — Developer HUD">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 336" width="1000" height="336" role="img" aria-label="Muhammad Alif Ferdyansyah — Developer HUD v2">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0E17"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0D1420"/>
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090E18"/>
     </linearGradient>
     <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDAE"/>
-      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
       <stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
     <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDAE" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#38BDAE" stop-opacity="0.9"/>
-      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#38BDAE" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="1"/>
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0E1422"/>
-      <stop offset="100%" stop-color="#090D16"/>
+      <stop offset="0%" stop-color="#0D1422"/>
+      <stop offset="100%" stop-color="#070B14"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.55" stroke-opacity="0.45"/>
     </pattern>
-    <filter id="glowTeal" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="glowTeal" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="glowAmber" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="glowAmber" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="996" height="316" rx="18"/>
-    </clipPath>
-    <clipPath id="scopeClip">
-      <rect x="614" y="218" width="340" height="62" rx="8"/>
-    </clipPath>
+    <clipPath id="cardClip"><rect x="2" y="2" width="996" height="332" rx="18"/></clipPath>
+    <clipPath id="scopeClip"><rect x="614" y="226" width="336" height="66" rx="8"/></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes pulseRing { 0% { r: 4; opacity: 0.9; } 100% { r: 12; opacity: 0; } }
+      @keyframes pulseRing { 0% { r: 4; opacity: 0.95; } 100% { r: 13; opacity: 0; } }
       @keyframes waveShift { 0% { transform: translateX(0px); } 100% { transform: translateX(-160px); } }
-      @keyframes waveShiftSlow { 0% { transform: translateX(-160px); } 100% { transform: translateX(0px); } }
-      @keyframes scanBar { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 0.7; } 85% { opacity: 0.7; } 100% { transform: translateX(340px); opacity: 0; } }
-      @keyframes topPulse { 0% { transform: translateX(-450px); } 100% { transform: translateX(1000px); } }
-      .cursor { animation: blink 1.05s infinite; }
+      @keyframes waveShiftRev { 0% { transform: translateX(-160px); } 100% { transform: translateX(0px); } }
+      @keyframes scanBar { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 0.8; } 85% { opacity: 0.8; } 100% { transform: translateX(336px); opacity: 0; } }
+      @keyframes topPulse { 0% { transform: translateX(-420px); } 100% { transform: translateX(1020px); } }
+      @keyframes spinSlow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @keyframes spinRev { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
+      @keyframes dashFlow { 0% { stroke-dashoffset: 120; } 100% { stroke-dashoffset: 0; } }
+      @keyframes eq1 { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+      @keyframes eq2 { 0%,100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.25); } }
+      @keyframes eq3 { 0%,100% { transform: scaleY(0.5); } 50% { transform: scaleY(0.95); } }
+      .cursor { animation: blink 1s infinite; }
       .ping { animation: pulseRing 2s ease-out infinite; }
-      .wave1 { animation: waveShift 3.2s linear infinite; }
-      .wave2 { animation: waveShiftSlow 4.8s linear infinite; }
-      .scan { animation: scanBar 3.6s ease-in-out infinite; }
-      .beam { animation: topPulse 5s ease-in-out infinite; }
+      .wave1 { animation: waveShift 3s linear infinite; }
+      .wave2 { animation: waveShiftRev 4.6s linear infinite; }
+      .scan { animation: scanBar 3.4s ease-in-out infinite; }
+      .beam { animation: topPulse 4.6s ease-in-out infinite; }
+      .gyro1 { transform-origin: 505px 112px; animation: spinSlow 26s linear infinite; }
+      .gyro2 { transform-origin: 505px 112px; animation: spinRev 18s linear infinite; }
+      .trace { stroke-dasharray: 8 112; animation: dashFlow 2.6s linear infinite; }
+      .trace2 { stroke-dasharray: 6 114; animation: dashFlow 3.2s linear infinite; }
+      .b1 { transform-box: fill-box; transform-origin: bottom; animation: eq1 1.1s ease-in-out infinite; }
+      .b2 { transform-box: fill-box; transform-origin: bottom; animation: eq2 0.85s ease-in-out infinite; }
+      .b3 { transform-box: fill-box; transform-origin: bottom; animation: eq3 1.3s ease-in-out infinite; }
+      .b4 { transform-box: fill-box; transform-origin: bottom; animation: eq2 1.05s ease-in-out infinite; }
+      .b5 { transform-box: fill-box; transform-origin: bottom; animation: eq1 0.9s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Chassis -->
   <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="996" height="316" rx="18" fill="url(#bgGrad)"/>
-    <rect x="2" y="2" width="996" height="316" fill="url(#grid)"/>
+    <rect x="2" y="2" width="996" height="332" rx="18" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="996" height="332" fill="url(#grid)"/>
 
-    <!-- Ambient Corner Glows -->
-    <circle cx="110" cy="40" r="170" fill="#38BDAE" opacity="0.07"/>
-    <circle cx="910" cy="280" r="190" fill="#F59E0B" opacity="0.07"/>
+    <!-- Ambient Glows -->
+    <circle cx="100" cy="40" r="180" fill="#38BDAE" opacity="0.08"/>
+    <circle cx="920" cy="295" r="200" fill="#F59E0B" opacity="0.08"/>
+    <circle cx="505" cy="112" r="105" fill="#60A5FA" opacity="0.05"/>
 
-    <!-- Animated Top Light Beam -->
+    <!-- Rotating Gyroscope Reticle Backdrop -->
+    <g opacity="0.35">
+      <circle class="gyro1" cx="505" cy="112" r="68" fill="none" stroke="#38BDAE" stroke-width="1" stroke-dasharray="14 8 4 8"/>
+      <circle class="gyro2" cx="505" cy="112" r="50" fill="none" stroke="#F59E0B" stroke-width="1" stroke-dasharray="6 10"/>
+      <circle cx="505" cy="112" r="3" fill="#38BDAE"/>
+    </g>
+
+    <!-- Animated Circuit Traces Connecting Left Panel to Terminal -->
+    <g fill="none">
+      <path d="M564 112 H584 L594 102 H600" stroke="#1E293B" stroke-width="1.5"/>
+      <path class="trace" d="M564 112 H584 L594 102 H600" stroke="#38BDAE" stroke-width="2" filter="url(#glowTeal)"/>
+      <path d="M564 252 H584 L594 242 H600" stroke="#1E293B" stroke-width="1.5"/>
+      <path class="trace2" d="M564 252 H584 L594 242 H600" stroke="#F59E0B" stroke-width="2" filter="url(#glowAmber)"/>
+    </g>
+
+    <!-- Top Animated Light Beam -->
     <rect class="beam" x="0" y="2" width="380" height="2.5" fill="url(#topBeam)"/>
 
     <!-- Corner Precision Ticks -->
-    <g stroke="#334155" stroke-width="1.2" opacity="0.8">
+    <g stroke="#334155" stroke-width="1.2" opacity="0.85">
       <path d="M18 24 h10 M23 19 v10"/>
       <path d="M972 24 h10 M977 19 v10"/>
-      <path d="M18 296 h10 M23 291 v10"/>
-      <path d="M972 296 h10 M977 291 v10"/>
+      <path d="M18 312 h10 M23 307 v10"/>
+      <path d="M972 312 h10 M977 307 v10"/>
     </g>
 
-    <!-- LEFT COLUMN: Identity & Telemetry Tiles -->
-    <!-- Live Status Pill -->
-    <rect x="44" y="34" width="286" height="28" rx="14" fill="#131C2E" stroke="#24344D" stroke-width="1"/>
-    <circle cx="62" cy="48" r="4" fill="#38BDAE" filter="url(#glowTeal)"/>
-    <circle class="ping" cx="62" cy="48" r="4" fill="none" stroke="#38BDAE" stroke-width="1.5"/>
-    <text x="76" y="52" class="mono" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="0.8">ONLINE · SYS/READY · WIB UTC+7</text>
+    <!-- LEFT COLUMN -->
+    <!-- Status Pill + Live Equalizer -->
+    <rect x="42" y="32" width="322" height="30" rx="15" fill="#101829" stroke="#24344D" stroke-width="1"/>
+    <circle cx="60" cy="47" r="4" fill="#38BDAE" filter="url(#glowTeal)"/>
+    <circle class="ping" cx="60" cy="47" r="4" fill="none" stroke="#38BDAE" stroke-width="1.5"/>
+    <text x="74" y="51" class="mono" font-size="11" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">SYS/ONLINE · IDN UTC+7</text>
+    <!-- Mini Equalizer Bars inside status pill -->
+    <g transform="translate(310, 39)">
+      <rect class="b1" x="0" y="0" width="3.5" height="15" rx="1.5" fill="#38BDAE"/>
+      <rect class="b2" x="6" y="0" width="3.5" height="15" rx="1.5" fill="#60A5FA"/>
+      <rect class="b3" x="12" y="0" width="3.5" height="15" rx="1.5" fill="#F59E0B"/>
+      <rect class="b4" x="18" y="0" width="3.5" height="15" rx="1.5" fill="#38BDAE"/>
+      <rect class="b5" x="24" y="0" width="3.5" height="15" rx="1.5" fill="#F59E0B"/>
+    </g>
 
-    <!-- Name -->
-    <text x="44" y="108" class="sans" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">Muhammad Alif</text>
-    <text x="44" y="150" class="sans" font-size="38" font-weight="800" fill="url(#accentText)" letter-spacing="-0.8">Ferdyansyah</text>
+    <!-- Display Name -->
+    <text x="42" y="112" class="sans" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Muhammad Alif</text>
+    <text x="42" y="156" class="sans" font-size="40" font-weight="800" fill="url(#accentText)" letter-spacing="-1">Ferdyansyah</text>
 
-    <!-- Role Subtitle -->
-    <text x="44" y="182" class="mono" font-size="13" fill="#94A3B8" letter-spacing="0.4">Full-Stack Web · Mobile Apps · Embedded Robotics · Rust</text>
+    <!-- Subtitle -->
+    <text x="42" y="188" class="mono" font-size="12.8" fill="#94A3B8" letter-spacing="0.4">FULL-STACK WEB · FLUTTER &amp; KOTLIN · ESP32 ROBOTICS · RUST</text>
 
-    <!-- Hairline Separator -->
-    <line x1="44" y1="202" x2="564" y2="202" stroke="#1E293B" stroke-width="1"/>
+    <line x1="42" y1="208" x2="564" y2="208" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- 3 Telemetry Pillar Cards -->
-    <!-- Tile 1: Web -->
-    <rect x="44" y="218" width="164" height="68" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <rect x="44" y="218" width="164" height="3" rx="1.5" fill="#F59E0B"/>
-    <text x="58" y="241" class="mono" font-size="10.5" font-weight="700" fill="#F59E0B" letter-spacing="1">01 // WEB</text>
-    <text x="58" y="260" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Next.js 16 &amp; React</text>
-    <text x="58" y="275" class="mono" font-size="10" fill="#64748B">TypeScript · Appwrite</text>
+    <!-- 3 Telemetry Cards -->
+    <rect x="42" y="224" width="166" height="74" rx="11" fill="#0C1322" stroke="#1E293B" stroke-width="1"/>
+    <rect x="42" y="224" width="166" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="56" y="247" class="mono" font-size="10.5" font-weight="700" fill="#F59E0B" letter-spacing="1">01 // WEB</text>
+    <text x="56" y="268" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Next.js 16 · React</text>
+    <text x="56" y="285" class="mono" font-size="10" fill="#64748B">TS · Appwrite · Supabase</text>
 
-    <!-- Tile 2: Mobile -->
-    <rect x="220" y="218" width="164" height="68" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <rect x="220" y="218" width="164" height="3" rx="1.5" fill="#38BDAE"/>
-    <text x="234" y="241" class="mono" font-size="10.5" font-weight="700" fill="#38BDAE" letter-spacing="1">02 // MOBILE</text>
-    <text x="234" y="260" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Flutter &amp; Kotlin</text>
-    <text x="234" y="275" class="mono" font-size="10" fill="#64748B">Dart · On-Device AI</text>
+    <rect x="220" y="224" width="166" height="74" rx="11" fill="#0C1322" stroke="#1E293B" stroke-width="1"/>
+    <rect x="220" y="224" width="166" height="3" rx="1.5" fill="#38BDAE"/>
+    <text x="234" y="247" class="mono" font-size="10.5" font-weight="700" fill="#38BDAE" letter-spacing="1">02 // MOBILE</text>
+    <text x="234" y="268" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Flutter &amp; Kotlin</text>
+    <text x="234" y="285" class="mono" font-size="10" fill="#64748B">Dart · On-Device AI</text>
 
-    <!-- Tile 3: Hardware -->
-    <rect x="396" y="218" width="168" height="68" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <rect x="396" y="218" width="168" height="3" rx="1.5" fill="#818CF8"/>
-    <text x="410" y="241" class="mono" font-size="10.5" font-weight="700" fill="#818CF8" letter-spacing="1">03 // HARDWARE</text>
-    <text x="410" y="260" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">ESP32 &amp; Robotics</text>
-    <text x="410" y="275" class="mono" font-size="10" fill="#64748B">C++ · Rust · Sensors</text>
+    <rect x="398" y="224" width="166" height="74" rx="11" fill="#0C1322" stroke="#1E293B" stroke-width="1"/>
+    <rect x="398" y="224" width="166" height="3" rx="1.5" fill="#818CF8"/>
+    <text x="412" y="247" class="mono" font-size="10.5" font-weight="700" fill="#818CF8" letter-spacing="1">03 // HARDWARE</text>
+    <text x="412" y="268" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">ESP32 &amp; Robotics</text>
+    <text x="412" y="285" class="mono" font-size="10" fill="#64748B">C++ · Rust · Sensors</text>
 
-    <!-- RIGHT COLUMN: Terminal + Live Oscilloscope -->
-    <rect x="600" y="34" width="368" height="254" rx="14" fill="url(#termGrad)" stroke="#24344D" stroke-width="1.2"/>
-    <!-- Window Top Bar -->
-    <path d="M600 48 a14 14 0 0 1 14 -14 h340 a14 14 0 0 1 14 14 v18 h-368 z" fill="#131B2E"/>
-    <line x1="600" y1="66" x2="968" y2="66" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="620" cy="50" r="4.5" fill="#EF4444" opacity="0.9"/>
-    <circle cx="635" cy="50" r="4.5" fill="#F59E0B" opacity="0.9"/>
-    <circle cx="650" cy="50" r="4.5" fill="#10B981" opacity="0.9"/>
-    <text x="784" y="54" text-anchor="middle" class="mono" font-size="11" fill="#64748B">alif@dev — ~/portfolio</text>
+    <!-- RIGHT COLUMN: Terminal + Oscilloscope -->
+    <rect x="600" y="32" width="366" height="270" rx="14" fill="url(#termGrad)" stroke="#24344D" stroke-width="1.2"/>
+    <path d="M600 46 a14 14 0 0 1 14 -14 h338 a14 14 0 0 1 14 14 v18 h-366 z" fill="#121A2D"/>
+    <line x1="600" y1="64" x2="966" y2="64" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="620" cy="48" r="4.5" fill="#EF4444" opacity="0.9"/>
+    <circle cx="635" cy="48" r="4.5" fill="#F59E0B" opacity="0.9"/>
+    <circle cx="650" cy="48" r="4.5" fill="#10B981" opacity="0.9"/>
+    <text x="783" y="52" text-anchor="middle" class="mono" font-size="11" fill="#64748B">alif@arch — ~/control-deck</text>
 
-    <!-- Terminal Lines -->
-    <text x="618" y="92" class="mono" font-size="12" fill="#38BDAE">$</text>
-    <text x="632" y="92" class="mono" font-size="12" fill="#E2E8F0">whoami</text>
-    <text x="618" y="110" class="mono" font-size="11.5" fill="#94A3B8">Alifferdiansyah334 · Indonesia</text>
+    <text x="618" y="92" class="mono" font-size="12" fill="#38BDAE">❯</text>
+    <text x="633" y="92" class="mono" font-size="12" fill="#E2E8F0">neofetch --dev</text>
+    <text x="618" y="111" class="mono" font-size="11.5" fill="#94A3B8">user   : Alifferdiansyah334</text>
 
-    <text x="618" y="136" class="mono" font-size="12" fill="#F59E0B">$</text>
-    <text x="632" y="136" class="mono" font-size="12" fill="#E2E8F0">cat stack.json</text>
-    <text x="618" y="154" class="mono" font-size="11.5" fill="#7DD3FC">["TS", "Dart", "Rust", "Kotlin", "C++"]</text>
+    <text x="618" y="138" class="mono" font-size="12" fill="#F59E0B">❯</text>
+    <text x="633" y="138" class="mono" font-size="12" fill="#E2E8F0">cat langs.json</text>
+    <text x="618" y="157" class="mono" font-size="11.5" fill="#7DD3FC">["TS", "Dart", "Rust", "Kotlin", "C++"]</text>
 
-    <text x="618" y="180" class="mono" font-size="12" fill="#818CF8">$</text>
-    <text x="632" y="180" class="mono" font-size="12" fill="#E2E8F0">run --signal-monitor</text>
-    <text x="618" y="198" class="mono" font-size="11" fill="#34D399">● LIVE TELEMETRY STREAM ACTIVE</text>
-    <rect class="cursor" x="836" y="188" width="7" height="12" rx="1" fill="#F59E0B"/>
+    <text x="618" y="184" class="mono" font-size="12" fill="#818CF8">❯</text>
+    <text x="633" y="184" class="mono" font-size="12" fill="#E2E8F0">telemetry --stream</text>
+    <text x="618" y="203" class="mono" font-size="11" fill="#34D399">● SIGNAL LOCKED · 60Hz</text>
+    <rect class="cursor" x="786" y="193" width="7.5" height="12.5" rx="1" fill="#F59E0B"/>
 
-    <!-- Live Oscilloscope Screen -->
-    <rect x="614" y="218" width="340" height="62" rx="8" fill="#060A11" stroke="#1E293B" stroke-width="1"/>
+    <!-- Oscilloscope -->
+    <rect x="614" y="226" width="336" height="66" rx="8" fill="#05080F" stroke="#1E293B" stroke-width="1"/>
     <g clip-path="url(#scopeClip)">
-      <!-- Scope grid lines -->
-      <line x1="614" y1="249" x2="954" y2="249" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="4 4"/>
-      <line x1="699" y1="218" x2="699" y2="280" stroke="#1E293B" stroke-width="0.6" opacity="0.6"/>
-      <line x1="784" y1="218" x2="784" y2="280" stroke="#1E293B" stroke-width="0.6" opacity="0.6"/>
-      <line x1="869" y1="218" x2="869" y2="280" stroke="#1E293B" stroke-width="0.6" opacity="0.6"/>
+      <line x1="614" y1="259" x2="950" y2="259" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="4 4"/>
+      <line x1="698" y1="226" x2="698" y2="292" stroke="#1E293B" stroke-width="0.6" opacity="0.6"/>
+      <line x1="782" y1="226" x2="782" y2="292" stroke="#1E293B" stroke-width="0.6" opacity="0.6"/>
+      <line x1="866" y1="226" x2="866" y2="292" stroke="#1E293B" stroke-width="0.6" opacity="0.6"/>
 
-      <!-- Animated Teal Wave -->
       <path class="wave1" fill="none" stroke="#38BDAE" stroke-width="2" filter="url(#glowTeal)"
-        d="M614 249 Q634 224 654 249 T694 249 T734 249 T774 249 T814 249 T854 249 T894 249 T934 249 T974 249 T1014 249 T1054 249 T1094 249 T1134 249"/>
-
-      <!-- Animated Amber Secondary Pulse -->
-      <path class="wave2" fill="none" stroke="#F59E0B" stroke-width="1.5" opacity="0.85" filter="url(#glowAmber)"
-        d="M614 252 L640 252 L652 232 L662 268 L674 245 L686 252 L774 252 L800 252 L812 232 L822 268 L834 245 L846 252 L934 252 L960 252 L972 232 L982 268 L994 245 L1006 252 L1094 252"/>
-
-      <!-- Sweeping Radar Scanline -->
-      <rect class="scan" x="614" y="218" width="2" height="62" fill="#38BDAE" opacity="0.7"/>
+        d="M614 259 Q634 232 654 259 T694 259 T734 259 T774 259 T814 259 T854 259 T894 259 T934 259 T974 259 T1014 259 T1054 259 T1094 259 T1134 259"/>
+      <path class="wave2" fill="none" stroke="#F59E0B" stroke-width="1.6" opacity="0.9" filter="url(#glowAmber)"
+        d="M614 262 L640 262 L652 240 L662 278 L674 254 L686 262 L774 262 L800 262 L812 240 L822 278 L834 254 L846 262 L934 262 L960 262 L972 240 L982 278 L994 254 L1006 262 L1094 262"/>
+      <rect class="scan" x="614" y="226" width="2.2" height="66" fill="#38BDAE" opacity="0.75"/>
     </g>
-    <text x="624" y="232" class="mono" font-size="9" fill="#38BDAE" opacity="0.85">CH1 · COMMIT PULSE</text>
-    <text x="944" y="232" text-anchor="end" class="mono" font-size="9" fill="#F59E0B" opacity="0.85">60 FPS · SVG</text>
+    <text x="624" y="241" class="mono" font-size="9" fill="#38BDAE">CH1 · COMMIT WAVE</text>
+    <text x="940" y="241" text-anchor="end" class="mono" font-size="9" fill="#F59E0B">CH2 · ECG PULSE</text>
   </g>
-
-  <!-- Crisp Outer Border -->
-  <rect x="2" y="2" width="996" height="316" rx="18" fill="none" stroke="#24344D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="996" height="332" rx="18" fill="none" stroke="#24344D" stroke-width="1.5"/>
 </svg>
