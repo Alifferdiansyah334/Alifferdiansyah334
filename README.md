@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Alifferdiansyah334">
-    <img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/hero-hud.svg" width="100%" alt="Muhammad Alif Ferdyansyah — Developer HUD" />
+    <img src="assets/hero-hud.svg" width="100%" alt="Muhammad Alif Ferdyansyah — Developer HUD" />
   </a>
 
   <br />
@@ -16,7 +16,7 @@
   </p>
 </div>
 
-<img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/section-divider.svg" width="100%" alt="Divider" />
+<img src="assets/section-divider.svg" width="100%" alt="Divider" />
 
 ### <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" alt="Wave" /> About Me
 
@@ -31,19 +31,19 @@ I'm **Muhammad Alif Ferdyansyah**, a full-stack builder working at the intersect
 
 <br clear="both" />
 
-<img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/section-divider.svg" width="100%" alt="Divider" />
+<img src="assets/section-divider.svg" width="100%" alt="Divider" />
 
 ### <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="26" alt="Rocket" /> Featured Builds
 
 <div align="center">
-  <a href="https://github.com/Alifferdiansyah334/Scitech-Inventory-Management"><img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/card-sims.svg" width="49%" alt="Scitech-Inventory-Management" /></a>
-  <a href="https://github.com/Alifferdiansyah334/TuiTrack"><img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/card-tuitrack.svg" width="49%" alt="TuiTrack" /></a>
+  <a href="https://github.com/Alifferdiansyah334/Scitech-Inventory-Management"><img src="assets/card-sims.svg" width="49%" alt="Scitech-Inventory-Management" /></a>
+  <a href="https://github.com/Alifferdiansyah334/TuiTrack"><img src="assets/card-tuitrack.svg" width="49%" alt="TuiTrack" /></a>
   <br />
-  <a href="https://github.com/Alifferdiansyah334/PlantifyAI"><img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/card-plantify.svg" width="49%" alt="PlantifyAI" /></a>
-  <a href="https://github.com/Alifferdiansyah334/Scitech-Website"><img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/card-scitech-web.svg" width="49%" alt="Scitech-Website" /></a>
+  <a href="https://github.com/Alifferdiansyah334/PlantifyAI"><img src="assets/card-plantify.svg" width="49%" alt="PlantifyAI" /></a>
+  <a href="https://github.com/Alifferdiansyah334/Scitech-Website"><img src="assets/card-scitech-web.svg" width="49%" alt="Scitech-Website" /></a>
   <br />
-  <a href="https://github.com/Alifferdiansyah334/quiz-app"><img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/card-quizify.svg" width="49%" alt="Quizify" /></a>
-  <a href="https://github.com/Alifferdiansyah334/BaileyJS-Whatsapp-ChatBot"><img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/card-baileys.svg" width="49%" alt="BaileyJS-Whatsapp-ChatBot" /></a>
+  <a href="https://github.com/Alifferdiansyah334/quiz-app"><img src="assets/card-quizify.svg" width="49%" alt="Quizify" /></a>
+  <a href="https://github.com/Alifferdiansyah334/BaileyJS-Whatsapp-ChatBot"><img src="assets/card-baileys.svg" width="49%" alt="BaileyJS-Whatsapp-ChatBot" /></a>
 </div>
 
 <br />
@@ -62,15 +62,15 @@ I'm **Muhammad Alif Ferdyansyah**, a full-stack builder working at the intersect
 
 </details>
 
-<img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/section-divider.svg" width="100%" alt="Divider" />
+<img src="assets/section-divider.svg" width="100%" alt="Divider" />
 
 ### Engineering Radar & Stack Telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/skill-radar.svg" width="100%" alt="Engineering Capability Radar and Stack Telemetry" />
+  <img src="assets/skill-radar.svg" width="100%" alt="Engineering Capability Radar and Stack Telemetry" />
 </div>
 
-<img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/section-divider.svg" width="100%" alt="Divider" />
+<img src="assets/section-divider.svg" width="100%" alt="Divider" />
 
 ### <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="24" alt="Live Activity" /> Live Activity Graphs & 3D Skyline
 
@@ -108,7 +108,7 @@ I'm **Muhammad Alif Ferdyansyah**, a full-stack builder working at the intersect
   </picture>
 </div>
 
-<img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/section-divider.svg" width="100%" alt="Divider" />
+<img src="assets/section-divider.svg" width="100%" alt="Divider" />
 
 ### Core Toolkit
 
@@ -145,5 +145,5 @@ I'm **Muhammad Alif Ferdyansyah**, a full-stack builder working at the intersect
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Alifferdiansyah334/Alifferdiansyah334/main/assets/footer-signal.svg" width="100%" alt="Footer Signal Wave" />
+  <img src="assets/footer-signal.svg" width="100%" alt="Footer Signal Wave" />
 </div>
