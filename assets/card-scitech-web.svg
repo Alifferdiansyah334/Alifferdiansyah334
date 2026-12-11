@@ -12,21 +12,14 @@
   <rect x="1.5" y="1.5" width="487" height="167" rx="14" fill="url(#cBg)" stroke="#24344D" stroke-width="1.2"/>
   <rect x="24" y="1.5" width="130" height="3" rx="1.5" fill="#60A5FA"/>
   <circle cx="460" cy="24" r="78" fill="#60A5FA" opacity="0.06"/>
-
-  <!-- Status Pill -->
   <circle cx="30" cy="30" r="3.5" fill="#60A5FA">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <text x="41" y="34" class="mono" font-size="10" font-weight="700" fill="#60A5FA" letter-spacing="1">BRAND WEB // NEXT.JS 16</text>
-
-  <!-- Title & Desc -->
   <text x="24" y="68" class="sans" font-size="18.5" font-weight="800" fill="#F8FAFC" letter-spacing="-0.3">Scitech-Website</text>
   <text x="24" y="92" class="sans" font-size="12.2" fill="#94A3B8">Official company profile platform for Scitech</text>
-  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">Academy crafted with React 19 & Tailwind CSS.</text>
-
-  <!-- Animated Micro-Motif -->
-  
-          <g transform="translate(410, 25)" fill="none" stroke="#60A5FA">
+  <text x="24" y="109" class="sans" font-size="12.2" fill="#94A3B8">Academy crafted with React 19 &amp; Tailwind CSS.</text>
+  <g transform="translate(410, 25)" fill="none" stroke="#60A5FA">
             <rect x="0" y="0" width="52" height="36" rx="6" stroke-opacity="0.45" stroke-width="1"/>
             <line x1="0" y1="11" x2="52" y2="11" stroke-opacity="0.35"/>
             <circle cx="9" cy="5.5" r="1.8" fill="#60A5FA" stroke="none"/>
@@ -34,13 +27,6 @@
             <rect x="7" y="17" width="38" height="4" rx="2" fill="#60A5FA" stroke="none" opacity="0.75"><animate attributeName="width" values="18;38;18" dur="2.8s" repeatCount="indefinite"/></rect>
             <rect x="7" y="25" width="26" height="4" rx="2" fill="#38BDAE" stroke="none" opacity="0.5"/>
           </g>
-        
-
-  <!-- Tech Pills -->
-  <rect x="24" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="69.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Next.js 16</text>
-  <rect x="122.0" y="126" width="76" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="159.8" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">React 19</text>
-  <rect x="205.6" y="126" width="76" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="243.4" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Tailwind</text>
-
-  <!-- Action Hint -->
+  <rect x="24" y="126" width="90" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="69.0" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Next.js 16</text><rect x="122.0" y="126" width="76" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="159.8" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">React 19</text><rect x="205.6" y="126" width="76" height="24" rx="6" fill="#131C2E" stroke="#24344D" stroke-width="1"/><text x="243.4" y="142" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Tailwind</text>
   <text x="466" y="142" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#60A5FA">OPEN ↗</text>
 </svg>
