@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="Animated Signal Divider">
+  <defs>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38BDAE" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes glide { 0% { transform: translateX(-260px); } 100% { transform: translateX(1060px); } }
+      @keyframes glowDot { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .packet { animation: glide 3.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .node { animation: glowDot 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <line x1="0" y1="12" x2="1000" y2="12" stroke="#1E293B" stroke-width="1.2"/>
+  <rect class="packet" x="0" y="10.5" width="220" height="3" rx="1.5" fill="url(#pulseGrad)"/>
+  <polygon class="node" points="500,5 507,12 500,19 493,12" fill="#0D1117" stroke="#38BDAE" stroke-width="1.5"/>
+  <circle cx="500" cy="12" r="2.2" fill="#F59E0B"/>
+</svg>
